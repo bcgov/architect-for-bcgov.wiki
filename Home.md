@@ -1,1 +1,1 @@
-Enterprise Architecture 2.0
+**Enterprise Architecture**
